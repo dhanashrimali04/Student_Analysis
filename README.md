@@ -109,6 +109,9 @@ Open `Student_Analysis_Project.ipynb` and execute the cells to explore the analy
 - Explore additional statistical analysis.
 - Build an interactive student performance dashboard.
 
+  [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/dhanashrimali04/student_analysis?utm_source=readme&utm_medium=badge)
+  
+
 ## 👩‍💻 Author
 
 **Dhanashri Mali**
